@@ -1,4 +1,5 @@
 package com.thandapanda.lockedin
+import androidx.compose.animation.core.animateFloat
 
 import android.content.Intent
 import android.os.Bundle
