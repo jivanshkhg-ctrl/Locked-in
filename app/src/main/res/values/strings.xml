@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LockedIn</string>
+    <string name="accessibility_desc">LockedIn checks which app (and which website or YouTube/Reels page) is open so it can block distractions during your focus sessions. It never records or uploads your screen.</string>
+</resources>
